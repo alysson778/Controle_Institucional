@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="academico/academico.csproj" />
+  <Project Path="Academico.Aplication/Academico.Aplication.csproj" />
+  <Project Path="Academico.CrossCutting/Academico.CrossCutting.csproj" />
+  <Project Path="Academico.Domain/Academico.Domain.csproj" />
+  <Project Path="Academico.Infrastructure/Academico.Infrastructure.csproj" />
+  <Project Path="Academico.Web/Academico.Web.csproj" />
 </Solution>
