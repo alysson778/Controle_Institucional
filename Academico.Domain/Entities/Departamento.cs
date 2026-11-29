@@ -1,5 +1,4 @@
-﻿using Academico.Domain.Entities;
-using Academico.Dominio.Entidades;
+﻿using Academico.Dominio.Entities;
 using System;
 using System.Collections.Generic;
 using System.Text;
