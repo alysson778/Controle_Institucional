@@ -18,8 +18,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Academico.Aplication\Academico.Aplication.csproj" />
-    <ProjectReference Include="..\Academico.CrossCutting\Academico.CrossCutting.csproj" />
+    <ProjectReference Include="..\Academico.Dados\Academico.Dados.csproj" />
+    <ProjectReference Include="..\Academico.Domain\Academico.Dominio.csproj" />
   </ItemGroup>
 
 </Project>

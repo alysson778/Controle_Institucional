@@ -12,8 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Academico.Aplication\Academico.Aplication.csproj" />
-    <ProjectReference Include="..\Academico.Domain\Academico.Domain.csproj" />
+    <ProjectReference Include="..\Academico.Domain\Academico.Dominio.csproj" />
   </ItemGroup>
 
   <ItemGroup>
