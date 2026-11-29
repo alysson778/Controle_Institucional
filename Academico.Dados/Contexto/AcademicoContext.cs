@@ -1,4 +1,4 @@
-﻿using Academico.Domain.Entities;
+﻿using Academico.Dominio.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace Academico.Dados.Contexto;
