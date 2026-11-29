@@ -3,5 +3,6 @@
   <Project Path="Academico.CrossCutting/Academico.CrossCutting.csproj" />
   <Project Path="Academico.Domain/Academico.Domain.csproj" />
   <Project Path="Academico.Infrastructure/Academico.Infrastructure.csproj" />
+  <Project Path="Academico.Teste/Academico.Teste.csproj" Id="a134ab99-9f20-4d3d-b7e3-f95126dd1670" />
   <Project Path="Academico.Web/Academico.Web.csproj" />
 </Solution>

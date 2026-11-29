@@ -6,4 +6,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Academico.Aplication\Academico.Aplication.csproj" />
+    <ProjectReference Include="..\Academico.CrossCutting\Academico.CrossCutting.csproj" />
+  </ItemGroup>
+
 </Project>
