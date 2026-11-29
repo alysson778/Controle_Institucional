@@ -2,28 +2,35 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Academico.Domain.Entities
-{
+
+namespace Academico.Dominio.Entities;
+
     public class Instituicao
     {
-        public long InstituicaoID { get; set; }
-        public string Nome { get; set; } = string.Empty;
-        public string Endereco { get; set; }= string.Empty;
-    }
-    public class Departamento
-    {
-        public long DepartamentoID { get; set; }
-        public string Nome { get; set; } = string.Empty;
-    }
+        public long Id { get; private set; }
+        public string Nome { get; private set; } = string.Empty;
+        public string Endereco { get; private set; } = string.Empty;
+        public List<Departamento> Departamentos { get; private set; } = new();
 
-    public interface IInstituicaoRepository
-    {
-       Task<List<Instituicao>> ListarAsync();
-       Task<Instituicao?> ObterPorIdAsync(long id);
-       Task AdicionarAsync(Instituicao instituicao);
-       Task AtualizarAsync(Instituicao instituicao);
-       Task RemoverAsync(Instituicao instituicao);
-    }
+        private Instituicao() { }
+
+        public Instituicao(string nome, string endereco)
+        {
+            Atualizar(nome, endereco);
+        }
+
+        public void Atualizar(string nome, string endereco)
+        {
+            if (string.IsNullOrWhiteSpace(nome))
+                throw new ArgumentException("O nome da instituição é obrigatório.");
+
+            Nome = nome.Trim();
+            Endereco = endereco?.Trim() ?? string.Empty;
+        }
+    
 }
+
+    
+    
 
    
