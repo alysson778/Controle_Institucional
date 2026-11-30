@@ -1,8 +1,52 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Início";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="py-4 text-center">
+    <h1 class="display-5 fw-bold">Gestão Acadêmica em Camadas</h1>
+    <p class="lead text-muted mt-2">
+        Aplicação ASP.NET Core MVC com Entity Framework Core dividida em Domínio, Dados e Web.
+    </p>
+
+    <div class="d-flex justify-content-center gap-3 mt-4">
+        <a asp-controller="Instituicao" asp-action="Index" class="btn btn-primary btn-lg">
+            Gerenciar Instituições
+        </a>
+        <a asp-controller="Departamento" asp-action="Index" class="btn btn-outline-primary btn-lg">
+            Gerenciar Departamentos
+        </a>
+    </div>
+</div>
+
+<div class="row mt-4 g-3 text-start">
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">1. Domínio</h5>
+                <p class="card-text text-muted">
+                    Entidades <code>Instituicao</code> e <code>Departamento</code>, validações e relacionamento 1:N.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">2. Dados</h5>
+                <p class="card-text text-muted">
+                    <code>AcademicoContext</code>, Migrations do Entity Framework Core e repositórios.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">3. Web (MVC)</h5>
+                <p class="card-text text-muted">
+                    Controllers e Views Razor integrados ao layout com Bootstrap.
+                </p>
+            </div>
+        </div>
+    </div>
 </div>

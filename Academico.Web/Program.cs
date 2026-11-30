@@ -29,5 +29,6 @@ app.UseAuthorization();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Instituicao}/{action=Index}/{id?}");
+    
 
 app.Run();
