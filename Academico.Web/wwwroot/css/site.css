@@ -1,31 +1,233 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+:root {
+    --bg-page: #f5f6f8;
+    --bg-surface: #ffffff;
+    --text-main: #1c2430;
+    --text-muted: #5c6878;
+    --border-color: #e2e6ec;
+    --primary: #1f4e5f;
+    --primary-hover: #163a47;
+    --danger-soft: #b42318;
+    --danger-bg: #fef3f2;
 }
 
 html {
-  position: relative;
-  min-height: 100%;
+    font-size: 15px;
+    position: relative;
+    min-height: 100%;
 }
 
 body {
-  margin-bottom: 60px;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    margin-bottom: 60px;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+/* Navbar alinhada e discreta */
+.navbar {
+    background-color: var(--bg-surface) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    box-shadow: none !important;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary) !important;
+    letter-spacing: -0.02em;
 }
+
+.nav-link {
+    color: var(--text-muted) !important;
+    font-weight: 500;
+    padding: 0.4rem 0.85rem !important;
+    border-radius: 6px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+    .nav-link:hover {
+        color: var(--text-main) !important;
+        background-color: #eef1f5;
+    }
+
+/* Cabeçalho da página (título + botões lado a lado) */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+    .page-header h2 {
+        margin: 0;
+        font-size: 1.55rem;
+        font-weight: 650;
+        letter-spacing: -0.02em;
+    }
+
+/* Container branco para tabela e formulários */
+.surface-box {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Tabela limpa sem grades pesadas */
+.table {
+    margin-bottom: 0;
+    border-color: var(--border-color);
+}
+
+    .table thead th {
+        background-color: #fafbfc;
+        color: var(--text-muted);
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        border-bottom: 1px solid var(--border-color);
+        padding: 0.85rem 1rem;
+    }
+
+    .table tbody td {
+        padding: 0.85rem 1rem;
+        vertical-align: middle;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .table tbody tr:hover {
+        background-color: #fafbfc;
+    }
+
+/* Botões principais sobrios */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    font-weight: 500;
+    padding: 0.45rem 0.95rem;
+    border-radius: 6px;
+}
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+        background-color: var(--primary-hover);
+        border-color: var(--primary-hover);
+    }
+
+.btn-outline-secondary {
+    color: var(--text-main);
+    border-color: var(--border-color);
+    background-color: var(--bg-surface);
+    font-weight: 500;
+    padding: 0.45rem 0.95rem;
+    border-radius: 6px;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: #eef1f5;
+        border-color: #cfd6df;
+        color: var(--text-main);
+    }
+
+/* Ações na tabela (Editar / Excluir sem cara de link azul cru) */
+.action-link {
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    padding: 0.25rem 0.55rem;
+    border-radius: 5px;
+    transition: background-color 0.15s ease;
+}
+
+.action-edit {
+    color: var(--primary);
+}
+
+    .action-edit:hover {
+        background-color: #e8f0f3;
+        color: var(--primary-hover);
+    }
+
+.action-delete {
+    color: var(--danger-soft);
+}
+
+    .action-delete:hover {
+        background-color: var(--danger-bg);
+        color: var(--danger-soft);
+    }
+
+/* Formulários mais confortáveis */
+.form-card {
+    max-width: 560px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.form-label {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+.form-control,
+.form-select {
+    border-color: var(--border-color);
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.15rem rgba(31, 78, 95, 0.15);
+    }
+
+/* Rodapé discreto */
+.footer {
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-color) !important;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+    .footer a {
+        color: var(--text-muted);
+    }
+
+        .footer a:hover {
+            color: var(--primary);
+        }
+
+.content-shell {
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+    .page-header h2 {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: 650;
+        letter-spacing: -0.02em;
+    }

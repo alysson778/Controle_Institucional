@@ -7,6 +7,7 @@
 <h2>Editar Departamento</h2>
 
 <div asp-validation-summary="All" class="text-danger"></div>
+<div class="form-card">
 
 <form asp-action="Edit" method="post">
     <input type="hidden" name="id" value="@Model.Id" />
@@ -21,3 +22,4 @@
     <button type="submit" class="btn btn-success">Salvar Alterações</button>
     <a asp-action="Index" class="btn btn-secondary">Voltar</a>
 </form>
+</div>
