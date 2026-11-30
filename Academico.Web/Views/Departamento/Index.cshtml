@@ -1,0 +1,35 @@
+﻿@model IEnumerable<Academico.Dominio.Entities.Departamento>
+
+@{
+    ViewData["Title"] = "Departamentos";
+}
+
+<h2>Departamentos</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Novo Departamento</a>
+    <a asp-controller="Instituicao" asp-action="Index" class="btn btn-secondary">Ver Instituições</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Instituição</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Nome</td>
+                <td>@item.Instituicao?.Nome</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Editar</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
