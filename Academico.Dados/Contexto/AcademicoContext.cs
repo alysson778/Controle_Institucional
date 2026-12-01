@@ -19,3 +19,9 @@ public class AcademicoContext : DbContext
             .OnDelete(DeleteBehavior.Cascade);
     }
 }
+/* 
+sqllocaldb info
+sqllocaldb create mssqllocaldb
+sqllocaldb start mssqllocaldb
+Update-Database
+*/
